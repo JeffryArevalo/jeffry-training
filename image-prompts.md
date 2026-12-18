@@ -64,3 +64,11 @@ Photorealistic gym photo, side view. A fit athletic man in his 30s, short dark h
 
 **side-plank.jpg**
 Photorealistic gym photo, front view. A fit athletic man in his 30s, short dark hair, black athletic t-shirt and dark grey shorts, in a bright modern commercial gym, holding a side plank on an exercise mat: resting on one forearm with the elbow under the shoulder, feet stacked, hips lifted, body in a straight line, top hand on his hip. Sharp focus, even lighting, 4:3 landscape, no text, no watermark.
+
+## Day A (winter plan, added 2026-12-17)
+
+**bstance-rdl.jpg**
+Photorealistic gym photo, side view: the camera is at his side. A fit athletic man in his 30s, short dark hair, black athletic t-shirt and dark grey shorts, in a bright modern commercial gym, doing a B-stance Romanian deadlift at the bottom of the rep: a dumbbell in each hand hanging just below the knees, front foot flat carrying most of his weight, back foot's toes resting on the floor beside the front heel like a kickstand, hips pushed back, back flat, slight bend in the front knee. Sharp focus, even lighting, 4:3 landscape, no text, no watermark.
+
+**sl-hip-thrust.jpg**
+Photorealistic gym photo, side view: the camera is at his side, and a flat bench runs left to right behind his upper back, also seen from the side. A fit athletic man in his 30s, short dark hair, black athletic t-shirt and dark grey shorts, in a bright modern commercial gym, doing a single-leg hip thrust at the top of the rep: upper back on the bench, one foot flat on the floor, the other knee pulled up toward his chest, hips fully extended in a straight line from shoulders to knee, hips level. Sharp focus, even lighting, 4:3 landscape, no text, no watermark.

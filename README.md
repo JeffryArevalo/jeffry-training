@@ -1,6 +1,6 @@
 # Road to C&O 100
 
-Jeffry's 22-week plan from Nov 23, 2026 to the C&O Canal 100 on Apr 24, 2027: what to run each day and what to lift.
+Jeffry's 18-week winter plan from Dec 21, 2026 to the C&O Canal 100 on Apr 24, 2027 (with Seneca 50K and the Shamrock Marathon on the way): what to run each day and what to lift. Source: `Winter Training Plan 2026-27 Jeffry.xlsx`, MY PLAN tab.
 
 - Hosted on GitHub Pages. Open it in Safari on iPhone, tap Share, then "Add to Home Screen".
 - Running is a read-only weekly view: session, miles, and Easy / Hard / Race / Rest.

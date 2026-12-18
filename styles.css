@@ -276,6 +276,8 @@ img { display: block; }
 .wc-total { text-align: right; }
 .wc-total b { display: block; font-family: var(--display); font-weight: 800; font-size: 60px; line-height: 0.85; color: var(--accent); }
 .wc-total span { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); }
+.wc-note { display: flex; gap: 8px; align-items: flex-start; margin: 14px 0 0; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.wc-note svg { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--accent); }
 .wc-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--muted); }
 .wc-legend span { display: inline-flex; align-items: center; gap: 6px; }
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }

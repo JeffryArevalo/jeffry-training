@@ -9,7 +9,7 @@
   const toastEl = document.getElementById("toast");
   const WEIGHTS_KEY = "jeffry-weights";
   const HAS_PHOTO = new Set(typeof PHOTOS !== "undefined" ? PHOTOS : []);
-  const COVER = { A: "smith-squat", B: "lat-pulldown", light: "db-shoulder-press" };
+  const COVER = { A: "copenhagen", B: "lat-pulldown", light: "db-shoulder-press" };
 
   /* ---------- Icons ---------- */
   const svg = (p, sw) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw || 2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -232,7 +232,7 @@
 
         <div class="section-head"><h3>${t < START ? "Week 1" : "This week"}</h3><button class="link" data-go="#/run/w${wi + 1}">Week ${wi + 1} ${I.chev}</button></div>
         <button class="strip-card" data-go="#/run/w${wi + 1}" aria-label="Open week ${wi + 1}">
-          <div class="strip-head"><span>${esc(WEEKS[wi].dates)}</span><span><b>${esc(WEEKS[wi].total.replace(/^about /, ""))}</b></span></div>
+          <div class="strip-head"><span>${esc(WEEKS[wi].dates)}</span><span><b>${fmt(WEEKS[wi].total)} mi</b></span></div>
           ${weekStrip(wi)}
         </button>
       </section>`;
@@ -244,8 +244,6 @@
     const chips = WEEKS.map((x, i) =>
       `<button class="chip-week" data-go="#/run/w${x.n}" aria-pressed="${i === wi}" aria-label="Week ${x.n}"${i === wi ? ' id="chip-on"' : ""}>${x.n}${i === cw && started ? '<i class="now-dot"></i>' : ""}</button>`).join("");
     const count = (e) => w.days.filter((d) => d.e === e).length;
-    const totalNum = w.total.replace(/^about /, "").replace(/ mi.*$/, "");
-    const totalRest = w.total.replace(/^about \d+(\.\d+)? /, "");
 
     const rows = w.days.map((d, di) => {
       const date = dayDate(wi, di), isToday = iso(date) === tk;
@@ -270,7 +268,7 @@
     return `
       <section class="view sec-run">
         <header class="page-head">
-          <div><span class="eyebrow">22-week plan</span><h1>Running</h1></div>
+          <div><span class="eyebrow">${WEEKS.length}-week winter plan</span><h1>Running</h1></div>
         </header>
         <nav class="week-chips" aria-label="Weeks"><span class="wk-label">Week</span>${chips}</nav>
         <article class="week-card">
@@ -280,9 +278,10 @@
               <h2>Week ${w.n}</h2>
               <p>${esc(w.dates)}</p>
             </div>
-            <div class="wc-total"><b>${esc(totalNum)}</b><span>${esc(totalRest)}</span></div>
+            <div class="wc-total"><b>${fmt(w.total)}</b><span>mi planned</span></div>
           </div>
           ${weekStrip(wi)}
+          ${w.note ? `<p class="wc-note">${I.info}<span>${esc(w.note)}</span></p>` : ""}
           <div class="wc-legend">
             ${count("hard") ? `<span><i class="dot e-hard"></i>${count("hard")} hard</span>` : ""}
             ${count("easy") ? `<span><i class="dot e-easy"></i>${count("easy")} easy</span>` : ""}
@@ -499,6 +498,16 @@
   render();
 
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").catch(() => { /* offline support is optional */ });
+    // When a new version installs, reload once so it shows right away.
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || reloaded) return;
+      reloaded = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" })
+      .then((reg) => reg.update())
+      .catch(() => { /* offline support is optional */ });
   }
 })();
