@@ -1,6 +1,6 @@
 # Exercise photo prompts (Google Flow / Nano Banana, 4:3)
 
-Optional. The app works without photos. Save each result with the exact filename shown, put it in `images/`, and push. The photo appears on that exercise's screen automatically.
+Not used by the app since Dec 22, 2026: every exercise now has a demo clip, and strength moved home. Kept for reference, along with the photos in `images/`.
 
 Every prompt uses the same man, outfit and gym so the set looks consistent.
 
